@@ -1,0 +1,11 @@
+Dataset,Relative_Path,Thesis_Target,Source,Status,Notes
+sample_calendar,sample_calendar.csv,Aligned daily sample,Existing processed equities calendar,exact,501 dates from 2023-01-03 to 2024-12-30.
+equities,equities/*.csv,32 equity positions/risk factors,Existing processed Yahoo Finance equity files,exact,32 equity CSVs copied into thesis_ready.
+USDSEK,fx/USDSEK.csv,USD/SEK FX risk factor,Riksbank series SEKUSDPMI,exact,Public spot series aligned to thesis calendar.
+UST10_yield,rates/UST10_yield.csv,10Y US Treasury bond yield factor,FRED DGS10,exact,Matches thesis bond-yield proxy section.
+USD1Y_IRS,rates/USD1Y_IRS.csv,USD 1Y IRS rate factor,Existing local LSEG-derived Excel file,exact,"Mid rate from bid/ask, aligned to thesis calendar."
+SEK5Y_rate_proxy,rates/SEK5Y_rate_proxy.csv,SEK 5Y IRS rate factor,Riksbank series SEGVB5YC,proxy,Public 5Y Swedish government bond yield used because a clean public SEK 5Y IRS series was not present locally.
+EUR5Y_rate_proxy,rates/EUR5Y_rate_proxy.csv,EUR 5Y OIS rate factor,Riksbank series EMGVB5Y,proxy,Public 5Y EUR government bond yield used because ECB OIS automation was blocked in terminal and no local public OIS series was present.
+AAPL_235P_OTC_European_synthetic,options/AAPL_235P_OTC_European_synthetic.csv,Apple OTC European 235 Put,Existing local processed option workbook,exact,Uses the existing American-proxy implied-vol extraction and synthetic OTC price path already described in the thesis.
+VOLV_330C_OTC_European_synthetic,options/VOLV_330C_OTC_European_synthetic.csv,Volvo OTC European 330 Call,VOLV-B.ST equity data plus Riksbank policy-rate proxy,proxy,Synthetic series built with a 60-day realized-volatility proxy because no historical public Volvo exchange-traded proxy option series was found in the repo.
+SEK_1Yx5Y_payer_swaption_synthetic,swaptions/SEK_1Yx5Y_payer_swaption_synthetic.csv,SEK 1Yx5Y payer swaption,Existing local processed synthetic swaption CSV,exact,Already spans the aligned 501-day thesis sample.

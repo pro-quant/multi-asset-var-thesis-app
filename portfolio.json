@@ -1,0 +1,80 @@
+{
+  "total_portfolio_value_sek": 100000000.0,
+  "index_budget_sek": 40000000.0,
+  "index_raw_scores": {
+    "ATCO-A.ST": 9.97,
+    "INVE-B.ST": 9.06,
+    "VOLV-B.ST": 7.92,
+    "ASSA-B.ST": 5.68,
+    "HEXA-B.ST": 5.41,
+    "SEB-A.ST": 5.32,
+    "SAND.ST": 4.58,
+    "SWED-A.ST": 4.38,
+    "ABB.ST": 4.31,
+    "ERIC-B.ST": 4.18,
+    "ATCO-B.ST": 4.11,
+    "AZN.ST": 3.91,
+    "SHB-A.ST": 3.84,
+    "HM-B.ST": 3.35,
+    "ALFA.ST": 3.27,
+    "ESSITY-B.ST": 2.89,
+    "EVO.ST": 2.87,
+    "SAAB-B.ST": 2.11,
+    "TELIA.ST": 2.08,
+    "SCA-B.ST": 1.58,
+    "NDA-SE.ST": 1.52,
+    "SKF-B.ST": 1.51,
+    "BOL.ST": 1.47,
+    "TEL2-B.ST": 1.36,
+    "NIBE-B.ST": 1.26,
+    "GETI-B.ST": 0.88,
+    "ELUX-B.ST": 0.43,
+    "KINV-B.ST": 0.34,
+    "SINCH.ST": 0.31,
+    "SBB-B.ST": 0.11
+  },
+  "other_weights_pct": {
+    "AAPL": 15.0,
+    "MSFT": 15.0,
+    "UST10_BOND": 10.0,
+    "USD1Y_IRS": 10.0,
+    "AAPL_235P": 2.5,
+    "VOLV_330C": 2.5,
+    "SEK_1Yx5Y_PAYER": 5.0
+  },
+  "positions": {
+    "UST10_BOND": {
+      "type": "bond",
+      "currency": "USD",
+      "maturity_years": 10.0
+    },
+    "USD1Y_IRS": {
+      "type": "swap",
+      "currency": "USD",
+      "maturity_years": 1.0,
+      "pay_fixed": true
+    },
+    "AAPL_235P": {
+      "type": "option",
+      "currency": "USD",
+      "dataset_file": "options/AAPL_235P_OTC_European_synthetic.csv",
+      "underlying_factor": "EQ::AAPL",
+      "vol_factor": "VOL::AAPL_235P",
+      "rate_factor": "RATE::USD1Y_IRS"
+    },
+    "VOLV_330C": {
+      "type": "option",
+      "currency": "SEK",
+      "dataset_file": "options/VOLV_330C_OTC_European_synthetic.csv",
+      "underlying_factor": "EQ::VOLV-B.ST",
+      "vol_factor": "VOL::VOLV_330C"
+    },
+    "SEK_1Yx5Y_PAYER": {
+      "type": "swaption",
+      "currency": "SEK",
+      "dataset_file": "swaptions/SEK_1Yx5Y_payer_swaption_synthetic.csv",
+      "forward_factor": "SWAPTION::FWD_BP",
+      "vol_factor": "SWAPTION::VOL_LOG"
+    }
+  }
+}

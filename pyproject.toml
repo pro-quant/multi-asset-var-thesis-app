@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "multi-asset-var-thesis-app"
+version = "0.1.0"
+description = "Thesis-only multi-asset VaR application."
+requires-python = ">=3.10"
+dependencies = [
+  "matplotlib>=3.8",
+  "numpy>=1.26",
+  "pandas>=2.2",
+  "scipy>=1.12"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["multi_asset_var"]

@@ -1,0 +1,19 @@
+{
+  "confidence_level": 0.99,
+  "window_size": 252,
+  "time_horizon_days": 1,
+  "num_monte_carlo_simulations": 10000,
+  "run_backtest": true,
+  "backtest_monte_carlo_simulations": 10000,
+  "random_seed": 42,
+  "parametric_distribution": "normal",
+  "monte_carlo_covariance_model": "ewma",
+  "monte_carlo_distribution": "t",
+  "monte_carlo_t_df": 6.0,
+  "ewma_lambda": 0.97,
+  "plot_student_t_diagnostic": true,
+  "show_plots": false,
+  "save_plots": true,
+  "output_dir": "reports/generated",
+  "monte_carlo_mean_mode": "historical_mean"
+}
