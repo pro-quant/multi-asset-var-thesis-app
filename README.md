@@ -45,8 +45,4 @@ The current default configuration uses:
 - normal Parametric VaR
 - EWMA covariance and Student-t shocks for Monte Carlo
 
-## Note On Data
 
-Some datasets in this repository may be derived from external market-data
-sources. Redistribution should be checked against the relevant data-access
-terms before public release.
